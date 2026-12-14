@@ -7,7 +7,7 @@
 #include "lwip/prot/iana.h"         // HTTPS port number
 
 
-#define RECV_BUF_SIZE 7048
+#define RECV_BUF_SIZE 10048
 #define MAX_CERTIFICATE_LEN 5024
 #define MAX_REQUEST_METHOD_LEN 50
 #define PATH_MAX 256
